@@ -1,5 +1,9 @@
 ## Data driven dynamic component
-Below components & directives make the data driven and generic set of components (family). These are independent of Samarth and can be re-usable in any Angular.io web app, hence there will not be any assumption, reference to Samarth in these family of components 
+**Objective**: Create a component, which can be easily extensible for different type of elements (content) of views, yet keeping a standard user interface
+
+Below components & directives make the data driven and generic set of components (family). 
+
+These are independent of Samarth and can be re-usable in any Angular.io web app, hence there will not be any assumption, reference to Samarth in these family of components 
 
 Module Name: `sam-dyna-component`
 
