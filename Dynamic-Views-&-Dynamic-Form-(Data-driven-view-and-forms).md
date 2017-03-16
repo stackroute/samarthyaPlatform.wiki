@@ -7,4 +7,5 @@ Module Name: `sam-dyna-component`
 - `sam-dyna-form` : Renders data as Form input, used for create/edit or modify
 - `sam-dyna-element-directive` : Encapsulates all possible HTML Elements as Material components, element will be rendered as one of these, based on the config data supplied
 - `sam-dyna-element-service` : Handles fetching data for the view from source (server) and supplies to the component
+- `sam-dyna-element-form-service` : Handles fetching data for the view from source (server) and supplies to the component as form group consisting form controls/element
 - `sam-dyna-element-base` : Standardises the format or structure in which the view & form config data has to be passed
